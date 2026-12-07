@@ -4,6 +4,10 @@ Version numbers follow [the repository-specific SemVer policy](docs/semantic-ver
 
 ## [Unreleased]
 
+### Added (CI security leg; no change to the license text)
+- CI security leg without CodeQL (`.github/workflows/keamanan.yml`, `tools/ci/l1/`): gitleaks on the commit range plus the layered L1 checkers that apply (zizmor, actionlint, ShellCheck, Bandit). OpenGrep is N/A, dated 2026-12-07, because the repository has no JS/TS code of its own (internal cross-portfolio standard DL-098, DL-122, DL-136).
+- Hardening found by the leg: `actions/checkout` pinned to a commit SHA; `hashlib.sha1` calls (git blob ids, SPDX SHA-1) marked `usedforsecurity=False`. Output unchanged. `scripts/generate_sbom.py` now reviews `actions/cache` and `oven-sh/setup-bun` (MIT); SBOM regenerated.
+
 ### Changed
 - Renamed `LICENSE-MAP.md` to `COMPONENT-LICENSE-MAP.md` so GitHub detects only `LICENSE.md` as the repository license (no longer "licenses found"). Content unchanged; `LICENSE.md` and `VERSION` unchanged.
 
