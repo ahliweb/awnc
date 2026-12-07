@@ -19,7 +19,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 OUT = ROOT / "sbom/awnc.spdx.json"
 # Third-party Actions used by workflows, with upstream license verified from each repository.
-ACTION_LICENSES = {"actions/checkout": "MIT"}
+ACTION_LICENSES = {"actions/checkout": "MIT", "actions/cache": "MIT", "oven-sh/setup-bun": "MIT"}
 LEGAL = {"LICENSE.md": "LicenseRef-AW-NC-3.0.0", "licenses/AW-NC-1.0.0.md": "LicenseRef-AW-NC-1.0.0",
          "licenses/AW-NC-2.0.0.md": "LicenseRef-AW-NC-2.0.0"}
 
@@ -53,7 +53,7 @@ def build() -> dict:
     for i, f in enumerate(tracked(), 1):
         data = (ROOT / f).read_bytes()
         files.append({"SPDXID": f"SPDXRef-File-{i}", "fileName": "./" + f,
-                      "checksums": [{"algorithm": "SHA1", "checksumValue": hashlib.sha1(data).hexdigest()},
+                      "checksums": [{"algorithm": "SHA1", "checksumValue": hashlib.sha1(data, usedforsecurity=False).hexdigest()},
                                     {"algorithm": "SHA256", "checksumValue": hashlib.sha256(data).hexdigest()}],
                       "licenseConcluded": LEGAL.get(f, "NOASSERTION"), "copyrightText": "NOASSERTION"})
     extracted = [{"licenseId": lid, "name": lid.removeprefix("LicenseRef-"),

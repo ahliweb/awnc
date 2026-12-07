@@ -41,7 +41,7 @@ def main() -> int:
             if clause not in license_text:
                 errors.append(f"Missing operative clause: {clause}")
     legacy_bytes = (ROOT / "licenses/AW-NC-1.0.0.md").read_bytes()
-    git_sha = hashlib.sha1(b"blob " + str(len(legacy_bytes)).encode() + b"\0" + legacy_bytes).hexdigest()
+    git_sha = hashlib.sha1(b"blob " + str(len(legacy_bytes)).encode() + b"\0" + legacy_bytes, usedforsecurity=False).hexdigest()
     if git_sha != LEGACY_SHA:
         errors.append(f"Archived 1.0.0 bytes changed: {git_sha} != {LEGACY_SHA}")
     if major >= 3:
@@ -54,7 +54,7 @@ def main() -> int:
             if clause not in license_text:
                 errors.append(f"Missing operative Section 8 term: {clause}")
         previous_bytes = (ROOT / "licenses/AW-NC-2.0.0.md").read_bytes()
-        previous_sha = hashlib.sha1(b"blob " + str(len(previous_bytes)).encode() + b"\0" + previous_bytes).hexdigest()
+        previous_sha = hashlib.sha1(b"blob " + str(len(previous_bytes)).encode() + b"\0" + previous_bytes, usedforsecurity=False).hexdigest()
         if previous_sha != PREVIOUS_SHA:
             errors.append(f"Archived 2.0.0 changed: {previous_sha} != {PREVIOUS_SHA}")
         if "LicenseRef-AW-NC-3.0.0" not in read("COMPONENT-LICENSE-MAP.md"):
