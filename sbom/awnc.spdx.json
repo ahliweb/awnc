@@ -62,11 +62,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "cadb5aa488c4dcd2a8c51ddb3cdacdda611b459f"
+          "checksumValue": "57173cd851f263854a9d0002d1dfd2b0eea7f842"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "73278f8d1a37ddae0a5f4c056af9fcc79e24118d2161c09bd4c566cd7c2a2726"
+          "checksumValue": "a472168b32e58f33fb7f4fafebce9feecf82861caab00c5b81eb7191d1d660ef"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -78,11 +78,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "003dfd5d304a4867e67c2d948beab82798439f58"
+          "checksumValue": "7fb3cd816a145b258225463fa3736b0e6cc2a0fc"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "d321df86e6512d22607a0a36c773287da11e5410f1de656a5ba5cc284a625cfd"
+          "checksumValue": "297125f4add213c911c8336ca04d22a2d8f2de082e0a94da8ab1933339e02333"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -94,11 +94,11 @@
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "14abd4cabded66033f495a7bfc48397629ae569f"
+          "checksumValue": "efb17e36b7fa73fec237cef02389add11aa183e1"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "ed9d7affb01f45b790cbb593410ca593160fa17023b0ea34607d66773801e346"
+          "checksumValue": "6585fc30c6fd728ac45a4372b02ad7c6428452c79f740738eb5f699debcfc080"
         }
       ],
       "licenseConcluded": "NOASSERTION",
@@ -106,6 +106,22 @@
     },
     {
       "SPDXID": "SPDXRef-File-4",
+      "fileName": "./.claude/agents/peninjau-senior.md",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "73d006debd468d7e8eba9061681d3bc3c4f365df"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6692afbc6e0ac149c584e93506b4ecb88bb028f474d3c58e20894a86de428627"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-5",
       "fileName": "./.github/workflows/checks.yml",
       "checksums": [
         {
@@ -121,7 +137,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-5",
+      "SPDXID": "SPDXRef-File-6",
       "fileName": "./.github/workflows/keamanan.yml",
       "checksums": [
         {
@@ -137,7 +153,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-6",
+      "SPDXID": "SPDXRef-File-7",
       "fileName": "./.gitignore",
       "checksums": [
         {
@@ -153,23 +169,23 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-7",
+      "SPDXID": "SPDXRef-File-8",
       "fileName": "./AGENTS.md",
       "checksums": [
         {
           "algorithm": "SHA1",
-          "checksumValue": "49f4a05cf4a2687b72ea0a39b7c7e83bc201b582"
+          "checksumValue": "8ee472aeed4e44bbfbd862f866ffa1474c218e7c"
         },
         {
           "algorithm": "SHA256",
-          "checksumValue": "a81422f96eeb5f8206cfcafc40c647f159e4316917bc7157f70ff9b9d2b41676"
+          "checksumValue": "b2791f78bfc5be1de18ee033f5a04bddf3d18fc4d6878425b8aca03df5640c0e"
         }
       ],
       "licenseConcluded": "NOASSERTION",
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-8",
+      "SPDXID": "SPDXRef-File-9",
       "fileName": "./CHANGELOG.md",
       "checksums": [
         {
@@ -185,7 +201,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-9",
+      "SPDXID": "SPDXRef-File-10",
       "fileName": "./CODE_OF_CONDUCT.md",
       "checksums": [
         {
@@ -201,7 +217,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-10",
+      "SPDXID": "SPDXRef-File-11",
       "fileName": "./COMMERCIAL-LICENSING.md",
       "checksums": [
         {
@@ -217,7 +233,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-11",
+      "SPDXID": "SPDXRef-File-12",
       "fileName": "./COMPONENT-LICENSE-MAP.md",
       "checksums": [
         {
@@ -233,7 +249,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-12",
+      "SPDXID": "SPDXRef-File-13",
       "fileName": "./CONTRIBUTING.md",
       "checksums": [
         {
@@ -249,7 +265,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-13",
+      "SPDXID": "SPDXRef-File-14",
       "fileName": "./FAQ.md",
       "checksums": [
         {
@@ -265,7 +281,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-14",
+      "SPDXID": "SPDXRef-File-15",
       "fileName": "./LICENSE.md",
       "checksums": [
         {
@@ -281,7 +297,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-15",
+      "SPDXID": "SPDXRef-File-16",
       "fileName": "./NOTICE",
       "checksums": [
         {
@@ -297,7 +313,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-16",
+      "SPDXID": "SPDXRef-File-17",
       "fileName": "./README.md",
       "checksums": [
         {
@@ -313,7 +329,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-17",
+      "SPDXID": "SPDXRef-File-18",
       "fileName": "./SECURITY.md",
       "checksums": [
         {
@@ -329,7 +345,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-18",
+      "SPDXID": "SPDXRef-File-19",
       "fileName": "./VERSION",
       "checksums": [
         {
@@ -345,7 +361,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-19",
+      "SPDXID": "SPDXRef-File-20",
       "fileName": "./docs/adoption-guide.md",
       "checksums": [
         {
@@ -361,7 +377,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-20",
+      "SPDXID": "SPDXRef-File-21",
       "fileName": "./docs/akad-syari-id.md",
       "checksums": [
         {
@@ -377,7 +393,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-21",
+      "SPDXID": "SPDXRef-File-22",
       "fileName": "./docs/commercial-license-agreement-framework.md",
       "checksums": [
         {
@@ -393,7 +409,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-22",
+      "SPDXID": "SPDXRef-File-23",
       "fileName": "./docs/comparison.md",
       "checksums": [
         {
@@ -409,7 +425,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-23",
+      "SPDXID": "SPDXRef-File-24",
       "fileName": "./docs/evidence-and-references.md",
       "checksums": [
         {
@@ -425,7 +441,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-24",
+      "SPDXID": "SPDXRef-File-25",
       "fileName": "./docs/islamic-contractual-ethics.md",
       "checksums": [
         {
@@ -441,7 +457,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-25",
+      "SPDXID": "SPDXRef-File-26",
       "fileName": "./docs/legal-sharia-verification.md",
       "checksums": [
         {
@@ -457,7 +473,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-26",
+      "SPDXID": "SPDXRef-File-27",
       "fileName": "./docs/license-compliance-governance.md",
       "checksums": [
         {
@@ -473,7 +489,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-27",
+      "SPDXID": "SPDXRef-File-28",
       "fileName": "./docs/rationale.md",
       "checksums": [
         {
@@ -489,7 +505,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-28",
+      "SPDXID": "SPDXRef-File-29",
       "fileName": "./docs/sbom-and-provenance.md",
       "checksums": [
         {
@@ -505,7 +521,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-29",
+      "SPDXID": "SPDXRef-File-30",
       "fileName": "./docs/semantic-versioning.md",
       "checksums": [
         {
@@ -521,7 +537,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-30",
+      "SPDXID": "SPDXRef-File-31",
       "fileName": "./docs/trademark-policy.md",
       "checksums": [
         {
@@ -537,7 +553,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-31",
+      "SPDXID": "SPDXRef-File-32",
       "fileName": "./examples/example-commercial-request-email.md",
       "checksums": [
         {
@@ -553,7 +569,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-32",
+      "SPDXID": "SPDXRef-File-33",
       "fileName": "./examples/example-project-license-header.txt",
       "checksums": [
         {
@@ -569,7 +585,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-33",
+      "SPDXID": "SPDXRef-File-34",
       "fileName": "./examples/example-readme-snippet.md",
       "checksums": [
         {
@@ -585,7 +601,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-34",
+      "SPDXID": "SPDXRef-File-35",
       "fileName": "./fixtures/mixed-license/01-permissive-with-original/README.md",
       "checksums": [
         {
@@ -601,7 +617,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-35",
+      "SPDXID": "SPDXRef-File-36",
       "fileName": "./fixtures/mixed-license/01-permissive-with-original/expected-decision.json",
       "checksums": [
         {
@@ -617,7 +633,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-36",
+      "SPDXID": "SPDXRef-File-37",
       "fileName": "./fixtures/mixed-license/01-permissive-with-original/sbom.spdx.json",
       "checksums": [
         {
@@ -633,7 +649,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-37",
+      "SPDXID": "SPDXRef-File-38",
       "fileName": "./fixtures/mixed-license/02-modified-gpl3/README.md",
       "checksums": [
         {
@@ -649,7 +665,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-38",
+      "SPDXID": "SPDXRef-File-39",
       "fileName": "./fixtures/mixed-license/02-modified-gpl3/expected-decision.json",
       "checksums": [
         {
@@ -665,7 +681,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-39",
+      "SPDXID": "SPDXRef-File-40",
       "fileName": "./fixtures/mixed-license/02-modified-gpl3/sbom.spdx.json",
       "checksums": [
         {
@@ -681,7 +697,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-40",
+      "SPDXID": "SPDXRef-File-41",
       "fileName": "./fixtures/mixed-license/03-modified-agpl3-network/README.md",
       "checksums": [
         {
@@ -697,7 +713,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-41",
+      "SPDXID": "SPDXRef-File-42",
       "fileName": "./fixtures/mixed-license/03-modified-agpl3-network/expected-decision.json",
       "checksums": [
         {
@@ -713,7 +729,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-42",
+      "SPDXID": "SPDXRef-File-43",
       "fileName": "./fixtures/mixed-license/03-modified-agpl3-network/sbom.spdx.json",
       "checksums": [
         {
@@ -729,7 +745,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-43",
+      "SPDXID": "SPDXRef-File-44",
       "fileName": "./fixtures/mixed-license/04-gpl-aggregation/README.md",
       "checksums": [
         {
@@ -745,7 +761,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-44",
+      "SPDXID": "SPDXRef-File-45",
       "fileName": "./fixtures/mixed-license/04-gpl-aggregation/expected-decision.json",
       "checksums": [
         {
@@ -761,7 +777,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-45",
+      "SPDXID": "SPDXRef-File-46",
       "fileName": "./fixtures/mixed-license/04-gpl-aggregation/sbom.spdx.json",
       "checksums": [
         {
@@ -777,7 +793,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-46",
+      "SPDXID": "SPDXRef-File-47",
       "fileName": "./fixtures/mixed-license/05-proprietary-sdk/README.md",
       "checksums": [
         {
@@ -793,7 +809,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-47",
+      "SPDXID": "SPDXRef-File-48",
       "fileName": "./fixtures/mixed-license/05-proprietary-sdk/expected-decision.json",
       "checksums": [
         {
@@ -809,7 +825,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-48",
+      "SPDXID": "SPDXRef-File-49",
       "fileName": "./fixtures/mixed-license/05-proprietary-sdk/sbom.spdx.json",
       "checksums": [
         {
@@ -825,7 +841,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-49",
+      "SPDXID": "SPDXRef-File-50",
       "fileName": "./fixtures/mixed-license/06-unreviewed-contributions/README.md",
       "checksums": [
         {
@@ -841,7 +857,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-50",
+      "SPDXID": "SPDXRef-File-51",
       "fileName": "./fixtures/mixed-license/06-unreviewed-contributions/expected-decision.json",
       "checksums": [
         {
@@ -857,7 +873,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-51",
+      "SPDXID": "SPDXRef-File-52",
       "fileName": "./fixtures/mixed-license/06-unreviewed-contributions/sbom.spdx.json",
       "checksums": [
         {
@@ -873,7 +889,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-52",
+      "SPDXID": "SPDXRef-File-53",
       "fileName": "./fixtures/mixed-license/07-dual-or-vs-and/README.md",
       "checksums": [
         {
@@ -889,7 +905,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-53",
+      "SPDXID": "SPDXRef-File-54",
       "fileName": "./fixtures/mixed-license/07-dual-or-vs-and/expected-decision.json",
       "checksums": [
         {
@@ -905,7 +921,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-54",
+      "SPDXID": "SPDXRef-File-55",
       "fileName": "./fixtures/mixed-license/07-dual-or-vs-and/sbom.spdx.json",
       "checksums": [
         {
@@ -921,7 +937,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-55",
+      "SPDXID": "SPDXRef-File-56",
       "fileName": "./fixtures/mixed-license/08-historic-versions-coexist/README.md",
       "checksums": [
         {
@@ -937,7 +953,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-56",
+      "SPDXID": "SPDXRef-File-57",
       "fileName": "./fixtures/mixed-license/08-historic-versions-coexist/expected-decision.json",
       "checksums": [
         {
@@ -953,7 +969,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-57",
+      "SPDXID": "SPDXRef-File-58",
       "fileName": "./fixtures/mixed-license/08-historic-versions-coexist/sbom.spdx.json",
       "checksums": [
         {
@@ -969,7 +985,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-58",
+      "SPDXID": "SPDXRef-File-59",
       "fileName": "./licenses/AW-NC-1.0.0.md",
       "checksums": [
         {
@@ -985,7 +1001,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-59",
+      "SPDXID": "SPDXRef-File-60",
       "fileName": "./licenses/AW-NC-2.0.0.md",
       "checksums": [
         {
@@ -1001,7 +1017,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-60",
+      "SPDXID": "SPDXRef-File-61",
       "fileName": "./releases/2.0.0.md",
       "checksums": [
         {
@@ -1017,7 +1033,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-61",
+      "SPDXID": "SPDXRef-File-62",
       "fileName": "./releases/3.0.0.md",
       "checksums": [
         {
@@ -1033,7 +1049,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-62",
+      "SPDXID": "SPDXRef-File-63",
       "fileName": "./scripts/check_all.sh",
       "checksums": [
         {
@@ -1049,7 +1065,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-63",
+      "SPDXID": "SPDXRef-File-64",
       "fileName": "./scripts/check_baseline.py",
       "checksums": [
         {
@@ -1065,7 +1081,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-64",
+      "SPDXID": "SPDXRef-File-65",
       "fileName": "./scripts/check_fixtures.py",
       "checksums": [
         {
@@ -1081,7 +1097,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-65",
+      "SPDXID": "SPDXRef-File-66",
       "fileName": "./scripts/check_links.py",
       "checksums": [
         {
@@ -1097,7 +1113,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-66",
+      "SPDXID": "SPDXRef-File-67",
       "fileName": "./scripts/generate_sbom.py",
       "checksums": [
         {
@@ -1113,7 +1129,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-67",
+      "SPDXID": "SPDXRef-File-68",
       "fileName": "./scripts/license-baseline.txt",
       "checksums": [
         {
@@ -1129,7 +1145,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-68",
+      "SPDXID": "SPDXRef-File-69",
       "fileName": "./scripts/release_tags.sh",
       "checksums": [
         {
@@ -1145,7 +1161,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-69",
+      "SPDXID": "SPDXRef-File-70",
       "fileName": "./scripts/validate_license.py",
       "checksums": [
         {
@@ -1161,7 +1177,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-70",
+      "SPDXID": "SPDXRef-File-71",
       "fileName": "./tools/ci/l1/alat-l1.pin.json",
       "checksums": [
         {
@@ -1177,7 +1193,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-71",
+      "SPDXID": "SPDXRef-File-72",
       "fileName": "./tools/ci/l1/bandit-1.9.4.requirements.txt",
       "checksums": [
         {
@@ -1193,7 +1209,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-72",
+      "SPDXID": "SPDXRef-File-73",
       "fileName": "./tools/ci/l1/jalankan-l1.test.ts",
       "checksums": [
         {
@@ -1209,7 +1225,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-73",
+      "SPDXID": "SPDXRef-File-74",
       "fileName": "./tools/ci/l1/jalankan-l1.ts",
       "checksums": [
         {
@@ -1225,7 +1241,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-74",
+      "SPDXID": "SPDXRef-File-75",
       "fileName": "./tools/ci/l1/l1.test.ts",
       "checksums": [
         {
@@ -1241,7 +1257,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-75",
+      "SPDXID": "SPDXRef-File-76",
       "fileName": "./tools/ci/l1/osv-basis-data.ts",
       "checksums": [
         {
@@ -1257,7 +1273,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-76",
+      "SPDXID": "SPDXRef-File-77",
       "fileName": "./tools/ci/l1/pasang-alat-l1.ts",
       "checksums": [
         {
@@ -1273,7 +1289,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-77",
+      "SPDXID": "SPDXRef-File-78",
       "fileName": "./tools/ci/l1/pasang-bandit-phpstan.test.ts",
       "checksums": [
         {
@@ -1289,7 +1305,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-78",
+      "SPDXID": "SPDXRef-File-79",
       "fileName": "./tools/ci/l1/pasang-bandit-phpstan.ts",
       "checksums": [
         {
@@ -1305,7 +1321,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-79",
+      "SPDXID": "SPDXRef-File-80",
       "fileName": "./tools/ci/l1/pengecualian.contoh.json",
       "checksums": [
         {
@@ -1321,7 +1337,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-80",
+      "SPDXID": "SPDXRef-File-81",
       "fileName": "./tools/ci/l1/pengecualian.ts",
       "checksums": [
         {
@@ -1337,7 +1353,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-81",
+      "SPDXID": "SPDXRef-File-82",
       "fileName": "./tools/ci/l1/phpstan-bot.asc",
       "checksums": [
         {
@@ -1353,7 +1369,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-82",
+      "SPDXID": "SPDXRef-File-83",
       "fileName": "./tools/ci/l1/sigstore-trusted-root.json",
       "checksums": [
         {
@@ -1369,7 +1385,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-83",
+      "SPDXID": "SPDXRef-File-84",
       "fileName": "./tools/ci/l1/verifikasi-tanda-tangan.test.ts",
       "checksums": [
         {
@@ -1385,7 +1401,7 @@
       "copyrightText": "NOASSERTION"
     },
     {
-      "SPDXID": "SPDXRef-File-84",
+      "SPDXID": "SPDXRef-File-85",
       "fileName": "./tools/ci/l1/verifikasi-tanda-tangan.ts",
       "checksums": [
         {
@@ -1841,6 +1857,11 @@
       "spdxElementId": "SPDXRef-awnc",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-File-84"
+    },
+    {
+      "spdxElementId": "SPDXRef-awnc",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-85"
     }
   ],
   "hasExtractedLicensingInfos": [
